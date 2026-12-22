@@ -110,3 +110,8 @@ h2.sec{font-family:"Noto Sans JP",sans-serif;font-size:clamp(1.8rem,3.4vw,2.5rem
 
 footer{border-top:1px solid var(--line);padding:28px 0;color:var(--soft);font-size:.8rem}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+
+.status.live{background:#0E2A1C;border:1px solid #2E8B57;color:#5EE6A0}
+
+.has-img{background:none!important;padding:0!important;overflow:hidden}
+.has-img img{width:100%;height:100%;display:block;border-radius:inherit}

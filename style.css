@@ -207,3 +207,8 @@ section h2,.sec-head h2{font-family:"Noto Sans JP",sans-serif;font-weight:900}
 footer{border-top:1px solid var(--line);color:#9E99C4}
 input,select,textarea{color-scheme:dark}
 :focus-visible{outline:2px solid var(--brand);outline-offset:3px}
+
+.status.live{background:#0E2A1C;border:1px solid #2E8B57;color:#5EE6A0}
+
+.has-img{background:none!important;padding:0!important;overflow:hidden}
+.has-img img{width:100%;height:100%;display:block;border-radius:inherit}
